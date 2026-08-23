@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<!--
+  ===========================================================================
+  ENTRY TEMPLATE — copy this file to add a new restaurant.
+
+  1. Duplicate this file and rename it:  entry-yourplace.html
+  2. Find/replace  RESTAURANT NAME  with the real name.
+  3. Fill in every [ bracketed ] section and delete the .todo blocks.
+  4. Set the right badge (Level 1/2/3) and chip (preservation/hybrid/economic).
+  5. Add a card for it on entries.html and index.html.
+  6. Add a row to the SPECTRUM array at the top of assets/js/site.js so it
+     appears on the chart.
+  7. Drop photos into assets/img/ using the filenames referenced below.
+  ===========================================================================
+-->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RESTAURANT NAME — The New Italians</title>
+<meta name="description" content="[ One sentence describing this place. ]">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E🍲%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<link rel="stylesheet" href="assets/css/site.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="wordmark" href="index.html"><span class="dot"></span>The New <em>Italians</em></a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">☰ Menu</button>
+    <nav class="nav" id="primary-nav" aria-label="Primary">
+      <a href="index.html">Home</a>
+      <a href="method.html">The Method</a>
+      <a href="neighborhoods.html">Neighborhoods</a>
+      <a href="entries.html">The Kitchens</a>
+      <a href="analysis.html">Analysis</a>
+      <a href="sources.html">Sources</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="entry-hero">
+    <div class="wrap">
+      <div class="prose-wide">
+        <p class="breadcrumb">
+          <a href="index.html">Home</a><span class="sep">/</span>
+          <a href="entries.html">The Kitchens</a><span class="sep">/</span>
+          <span>RESTAURANT NAME</span>
+        </p>
+
+        <!-- Pick ONE badge and ONE chip -->
+        <div class="entry-tags">
+          <span class="badge badge--l1">👀 Level 1 — Observation</span>
+          <!-- <span class="badge badge--l2">🍽️ Level 2 — Observation + food</span> -->
+          <!-- <span class="badge badge--l3">🎙️ Level 3 — Interview</span> -->
+          <span class="chip chip--hybrid">Hybrid belonging</span>
+          <!-- <span class="chip chip--preservation">Cultural preservation</span> -->
+          <!-- <span class="chip chip--economic">Economic survival</span> -->
+        </div>
+
+        <h1 class="entry-title">RESTAURANT NAME</h1>
+        <p class="entry-sub">
+          [ One or two sentences giving away the most interesting thing about this case.
+          Do not save it for the end. ]
+        </p>
+      </div>
+
+      <dl class="factbar">
+        <div><dt class="k">Neighborhood</dt><dd class="v">[ ]</dd></div>
+        <div><dt class="k">Cuisine</dt><dd class="v">[ ]</dd></div>
+        <div><dt class="k">Visited</dt><dd class="v">[ date ]</dd></div>
+        <div><dt class="k">How we visited</dt><dd class="v">Level [ ]</dd></div>
+      </dl>
+
+      <!-- The map. Set data-place to the slug you gave this restaurant in the
+           PLACES array at the top of assets/js/site.js, and put the address,
+           phone and coordinates there. Nothing else here needs changing. -->
+      <div class="map-embed map-embed--hero reveal" data-map="place" data-place="[ slug ]"
+           aria-label="Map showing where this kitchen is in Rome"></div>
+    </div>
+  </section>
+
+  <section class="tight">
+    <div class="wrap">
+      <div class="prose-wide">
+
+        <div class="todo">
+          <span class="tag">Wire up the map</span>
+          Add this restaurant to the <strong>PLACES</strong> array at the top of
+          <strong>assets/js/site.js</strong> — name, slug, address, phone and
+          coordinates — then set <strong>data-place</strong> on the map in the header
+          above to match the slug. That one entry feeds both the map here and the
+          overview map on Neighborhoods. Leave <strong>lat</strong> and
+          <strong>lng</strong> as <strong>null</strong> until you have the real
+          coordinates, and the pin will show as unconfirmed rather than wrong.
+        </div>
+
+        <!-- Photo: point src at the file you will drop into assets/img/.
+             Until that file exists, a placeholder shows the data-ph text. -->
+        <figure class="photo">
+          <img src="assets/img/FILENAME.jpg" alt="[ describe the photo for screen readers ]"
+               data-ph="[ what this shot should show — this text appears in the placeholder ]">
+          <figcaption>[ Caption. Say something about the photo rather than just labelling it. ]</figcaption>
+        </figure>
+
+        <h2>Walking in</h2>
+        <p>
+          [ Two or three paragraphs of observation. The room, the smell, the sound, who
+          is eating and in what language, what is on the walls, what the menu is doing.
+          Be concrete, because specific detail is what a food blog runs on. ]
+        </p>
+
+        <!-- LEVEL 2+ ONLY -->
+        <h2>The food</h2>
+        <p>
+          [ Name the dish exactly as the menu writes it, describe what arrived, and
+          compare the claim to the plate: heat, ingredients, preparation. Give the price
+          and say what it suggests about who the kitchen is expecting. ]
+        </p>
+
+        <!-- LEVEL 3 ONLY -->
+        <h2>The interview</h2>
+        <p>
+          [ Who you spoke to and their relationship to the business. Then their account,
+          in reported speech, with direct quotes for the strongest lines. ]
+        </p>
+
+        <div class="quote">
+          <blockquote>
+            [ A word-for-word quote. Direct quotation counts for much more than
+            paraphrase, so use their words wherever they are available. ]
+          </blockquote>
+          <figcaption>[ Name or role, RESTAURANT NAME ]</figcaption>
+        </div>
+
+
+        <h2>What to order</h2>
+        <p class="lede">
+          Two dishes: the one we were told to order, and the one we would cross the
+          city for. They are not always the same.
+        </p>
+        <div class="dishes">
+          <div class="dish dish--theirs">
+            <div class="dish-icon">🍛</div>
+            <span class="dish-k">What they told us to order</span>
+            <p class="dish-v"><em>[ dish name ]</em></p>
+            <p class="dish-n"><em>[ Why they picked it, if they said. ]</em></p>
+          </div>
+          <div class="dish dish--ours">
+            <div class="dish-icon">💛</div>
+            <span class="dish-k">What we'd go back for</span>
+            <p class="dish-v"><em>[ dish name ]</em></p>
+            <p class="dish-n"><em>[ One or two sentences. What it tasted like, and why this one stuck with you. ]</em></p>
+          </div>
+        </div>
+
+        <h2>The five criteria</h2>
+        <div class="qa">
+          <div>
+            <p class="q">1 · What community does this restaurant represent?</p>
+            <p class="a">[ ]</p>
+          </div>
+          <div>
+            <p class="q">2 · Has the menu adapted to Roman tastes, or stayed close to its origin?</p>
+            <p class="a">[ ]</p>
+          </div>
+          <div>
+            <p class="q">3 · Does the owner feel connected to their culture through the food?</p>
+            <p class="a">[ Level 3 only. At Levels 1 and 2, write "Not answerable at this level" rather than guessing. ]</p>
+          </div>
+          <div>
+            <p class="q">4 · Do Romans eat here, or only people from the same community?</p>
+            <p class="a">[ Note the time of day, because the answer usually changes over the course of one. ]</p>
+          </div>
+          <div>
+            <p class="q">5 · What is the physical space doing about belonging?</p>
+            <p class="a">[ Décor, music, seating, the language on the signs. Is the room recognizing insiders or signalling to outsiders? ]</p>
+          </div>
+        </div>
+
+        <h2>What this case does to our argument</h2>
+        <p>
+          [ The most important section. Not "this was interesting", but what this case
+          confirms, complicates or breaks. A case that contradicts the argument is worth
+          more than one that confirms it, as long as you say so openly. ]
+        </p>
+
+        <nav class="pagenav">
+          <a class="prev" href="entries.html">
+            <span class="dir">← Back</span>
+            <span class="name">All the kitchens</span>
+          </a>
+          <a class="next" href="analysis.html">
+            <span class="dir">Next →</span>
+            <span class="name">The full analysis</span>
+          </a>
+        </nav>
+
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div>
+      <h4>The New Italians</h4>
+      <p>A student field study of immigrant-run kitchens in Rome. Six kitchens, five criteria, three levels of engagement.</p>
+    </div>
+    <div>
+      <h4>The project</h4>
+      <ul>
+        <li><a href="method.html">The Method</a></li>
+        <li><a href="neighborhoods.html">Neighborhoods</a></li>
+        <li><a href="entries.html">The Kitchens</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Reference</h4>
+      <ul>
+        <li><a href="analysis.html">Analysis</a></li>
+        <li><a href="sources.html">Sources &amp; Readings</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap colophon">© <span data-year>2026</span> · Student coursework.</div>
+</footer>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="assets/js/site.js"></script>
+</body>
+</html>
